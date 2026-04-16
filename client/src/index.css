@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #e2e8f0;
+    background: #0b1220;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.35rem;
+}
+
+.sub {
+  margin: 0 0 1.75rem;
+  opacity: 0.78;
+  font-size: 0.95rem;
+}
+
+.panel {
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  background: rgba(255, 255, 255, 0.72);
+  margin-bottom: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .panel {
+    border-color: rgba(226, 232, 240, 0.14);
+    background: rgba(15, 23, 42, 0.55);
+  }
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  background: #fff;
+  color: inherit;
+  padding: 0.55rem 0.9rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  button {
+    background: #111827;
+    border-color: rgba(226, 232, 240, 0.18);
+  }
+}
+
+button.primary {
+  background: #2563eb;
+  border-color: #1d4ed8;
+  color: #fff;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+}
+
+.file-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed rgba(15, 23, 42, 0.12);
+  font-size: 0.95rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .file-list li {
+    border-bottom-color: rgba(226, 232, 240, 0.12);
+  }
+}
+
+.file-list li:last-child {
+  border-bottom: none;
+}
+
+.muted {
+  opacity: 0.72;
+  font-size: 0.88rem;
+}
+
+.error {
+  color: #b91c1c;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .error {
+    color: #fca5a5;
+  }
+}
+
+pre.json {
+  margin: 0.75rem 0 0;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  overflow: auto;
+  max-height: 55vh;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  background: rgba(15, 23, 42, 0.06);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  pre.json {
+    background: rgba(0, 0, 0, 0.35);
+    border-color: rgba(226, 232, 240, 0.12);
+  }
+}
